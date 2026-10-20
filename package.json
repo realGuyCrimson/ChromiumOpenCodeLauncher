@@ -1,0 +1,14 @@
+{
+  "name": "chromium-opencode-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chromium extension + Windows native messaging host that starts OpenCode and opens its web UI when you type open.code.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "icons": "node scripts/make-icons.mjs"
+  }
+}

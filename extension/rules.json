@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "redirect", "redirect": { "extensionPath": "/launch.html" } },
+    "condition": {
+      "regexFilter": "^https?://open\\.code\\.?(:[0-9]+)?(/.*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]

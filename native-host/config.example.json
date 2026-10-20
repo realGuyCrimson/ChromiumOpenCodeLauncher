@@ -1,0 +1,9 @@
+{
+  "_comment": "Copied to config.json in the launcher folder's root by scripts\\install.ps1. Every key is optional; omitted keys use these defaults.",
+  "opencode_path": null,
+  "service_start_timeout_ms": 30000,
+  "readiness_timeout_ms": 30000,
+  "command_timeout_ms": 15000,
+  "use_pair_link": true,
+  "heartbeat_interval_ms": 5000
+}

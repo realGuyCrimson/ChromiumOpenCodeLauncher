@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starting OpenCode…</title>
+  <link rel="stylesheet" href="launch.css">
+  <script type="module" src="launch.js"></script>
+</head>
+<body>
+  <main>
+    <h1>OpenCode</h1>
+
+    <section id="working">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="status" role="status" aria-live="polite">Preparing…</p>
+    </section>
+    <p id="stalled" class="muted" hidden>OpenCode is running, but the browser has not connected to it yet.
+      Browsers open at most 6 connections to one server and every open OpenCode tab keeps one busy,
+      so close some other OpenCode tabs; this tab continues on its own once a connection is free.</p>
+
+    <section id="blocked" hidden>
+      <p>OpenCode was not started: <code>open.code</code> only launches it when you type it in the
+        address bar or click an <code>open.code</code> bookmark, and this time <span id="blocked-reason"></span>.</p>
+      <div class="buttons">
+        <button id="go-back" type="button" class="secondary">Go back</button>
+      </div>
+    </section>
+
+    <section id="error" hidden>
+      <p class="error-title" id="error-message"></p>
+      <p id="error-hint"></p>
+      <p class="muted"><span id="error-code"></span><span id="error-log"></span></p>
+      <details id="error-details" hidden>
+        <summary>Diagnostics</summary>
+        <pre id="error-diagnostics"></pre>
+      </details>
+      <div class="buttons">
+        <button id="retry" type="button">Try again</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

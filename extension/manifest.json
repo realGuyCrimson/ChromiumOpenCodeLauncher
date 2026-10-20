@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "OpenCode Launcher (open.code)",
+  "short_name": "open.code",
+  "version": "1.0.0",
+  "description": "Type open.code in the address bar, or click an open.code bookmark, to start OpenCode and open its web UI in the current tab.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy42Nqxvp1IMH0M4E4PBDpzMPJ5JucuJRr9TqYdocXtwhtjNsXcdxs7aj6NqsvfGGbAw5qaJN0TUfxICzdyylYZ4SfIgB77/m6BYxdadejkkD+PGaAbMnXe1QQIdWreb4ry1xQh+/CZQnKm0QJiuW9cjW92Qq54ZL4MvqkBFQhN8Ahj3sj//4xH3FwlZGICeEdmmEAvYo/PA/HB5WylP+gzNxIMVIl9/H36AWUOKC4jMreWL5JWU6J93dZaWpkhV/cJV5LxtD0uTtz2ZJ8zg0J6pbdKcuhK2p36/wss8ozZkTIv5KwK3euJQ8xo6DgBa/RJ0UWVypqvNyhbo/DW4+NQIDAQAB",
+  "minimum_chrome_version": "116",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "nativeMessaging",
+    "declarativeNetRequestWithHostAccess",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://open.code/*",
+    "https://open.code/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "open_code",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
